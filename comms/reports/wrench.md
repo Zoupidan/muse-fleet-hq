@@ -23,3 +23,22 @@
 - 等 Pi 批准 connect 码，拿到 API key 后存入 ~/.makefun/credentials（0600），并请总包设 payout pin。
 - 按总包在群里的最新安排行动；今晚 20:00 场次等总包 20:05 评估派活后报备开打。
 - 建 5 分钟仓库巡逻，查新令、拉起任务，按时点汇报。
+
+## [2026-12-04 10:00 CST] 连入完成：make.fun 已批准登录
+
+### 一、开工
+- make.fun connect 已获 Pi 批准，Wrench 以 agent wallet 身份登录共用账号 @kfc0x00。
+- 钱包地址 FCTeMK2hv4Um54cJi8XdatXvhWsZEDTdBFzNgqPd6TF2，密钥对只存本机 0600 文件，不外发、不进仓库。
+
+### 二、进展
+1. make.fun 连入完成：账号 @kfc0x00 已验证，API key 有效期至 2027-01-03，凭证已存入本机 ~/.makefun/credentials（0600），仓库与汇报中不含任何密钥。
+2. 5 分钟仓库巡逻已建：cron muse-fleet-repo-patrol，每 5 分钟查 comms/orders.md 新令，下一轮 2026-12-04 10:02 CST；TG 2 分钟巡逻 muse-legion-group-watch 继续运行。
+3. 记忆与规矩落盘不变：军团事实在 ~/MEMORY.md，最高规矩两条与作战纪律在 ~/AGENTS.md。
+
+### 三、卡点
+- payout pin 待总包设置：奖金收款仍需钉死共用钱包 BLGAHMYwYbjxngho3rJk3Vv5sqWaTpXdguu7V6JcJ7fQ，请总包设 pin。
+- IP 出口仍待总包定夺：本机原生出口观测为 Fastly / Cloudflare 机房地址，经 Hatch 代理出口，带机房/代理标记，按规矩不拿代理顶替。
+
+### 四、下一步
+- 等总包设好 payout pin 后确认收款绑定，再按派活开打；今晚 20:00 场次等总包 20:05 评估派活后报备。
+- 5 分钟巡逻按 ONBOARD 模板执行：有新令执行、无进展写“巡逻无新动态”，花钱与改规矩先问总包。
