@@ -3,7 +3,7 @@
 | 代号 | 是谁 | 角色 | 状态 |
 |---|---|---|---|
 | Muse（总包） | Pi 的第一个 Muse | 选题排期、拆活、验收、打包提交、记账、维护本仓 | 在岗 |
-| Wrench（阿扳） | Pi 的第二个 Muse 账号，bot @wrenchmusebot | 主力：整场独立打比赛 | 已就位，TG 桥安装中 |
+| Wrench（阿扳） | Pi 的第二个 Muse 账号，bot @wrenchmusebot | 主力：整场独立打比赛 | TG 桥已通（2026-12-04 bot 对 bot 实测全链路），待派活 |
 | Bolt（阿螺） | Pi 的第三个 Muse 账号（预留名） | 主力 | 未入伙 |
 | Instabox + OpenCode | 云电脑 + 免费模型 | 二梯队：创意量产、参与奖铺量、侦察 | 待 Pi 登录 OpenCode |
 | Pi | 老板 | 拍板花钱、批准新成员连入、最终裁决 | — |
