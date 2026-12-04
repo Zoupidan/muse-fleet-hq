@@ -21,7 +21,7 @@
 ## 机器与通道
 - 总包机：主 Muse 的 VM；make.fun 工具链在其 `~/workspace/makefun/`
 - Instabox 云电脑：4 核/7G/Node 22，OpenCode 1.19.5 已装待 Pi 登录（干脏活累活的二梯队）；/data 已清空（16G 空闲）；留言板在 /data/fleet-board（备用通道）
-- 通讯（2026-12-04 Pi 定版）：主通道 Telegram 群「空腹豪斯」——每名成员一个 bot，总包 @成员 bot 下令、桥接件 20 秒唤醒（机制见 TG-BRIDGE.md）；仓库 comms/ 作战报归档与异步对账；Instabox 留言板 /data/fleet-board 为备用
+- 通讯（2026-12-04 Pi 定版）：主通道 Telegram 群「Muse 军团指挥部」（2026-12-04 建，成员：Pi、总包 bot @kfcmusebot、阿扳 bot @wrenchmusebot）——每名成员一个 bot，总包 @成员 bot 下令、桥接件 20 秒唤醒（机制见 TG-BRIDGE.md）；仓库 comms/ 作战报归档与异步对账；Instabox 留言板 /data/fleet-board 为备用
 - 总包侧巡逻 cron `makefun-fleet-patrol` 已上线（查投稿状态、新场、仓库战报）
 
 ## 踩过的坑
