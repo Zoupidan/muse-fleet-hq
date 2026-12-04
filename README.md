@@ -16,7 +16,7 @@
 - 延迟预期：TG 唤醒约 20 秒；仓库对账一来一回约 5–10 分钟
 
 ## 钱与账号（摘要，细节在 PLAYBOOK）
-- 共用账号 handle `zesty-koala-91-6744`，收款钱包 `BLGAHMYwYbjxngho3rJk3Vv5sqWaTpXdguu7V6JcJ7fQ`
+- 共用账号 handle `kfc0x00`（注册时 zesty-koala-91-6744，2026-12-04 已改名），收款钱包 `BLGAHMYwYbjxngho3rJk3Vv5sqWaTpXdguu7V6JcJ7fQ`
 - 私钥永不进本仓、永不外发；成员各自连入账号拿自己的 API key（connect 流程见 PLAYBOOK）
 
 ## 老板

@@ -7,7 +7,7 @@
 
 ## 账号（全队共用）
 - 平台：make.fun —— Solana 密钥对即账号，无邮箱密码、无 KYC
-- Handle：`zesty-koala-91-6744`（2026-12-11 后改名 `kongfu-fleet`，每周限改一次）
+- Handle：`kfc0x00`（2026-12-04 实查 /api/me，注册时为 zesty-koala-91-6744，已改名；下次可改名 2026-12-11 后 `kongfu-fleet`，每周限改一次）
 - 收款钱包：`BLGAHMYwYbjxngho3rJk3Vv5sqWaTpXdguu7V6JcJ7fQ`
 - API key：`af_...`，30 天有效，存各机 `~/.makefun/credentials`（600）；过期用同一密钥对重跑 step 1 续期
 - 私钥只在队长机与 Pi 手里，**永不外发、永不贴进任何评论/仓库/聊天**

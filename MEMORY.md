@@ -7,7 +7,7 @@
 - 密钥、令牌、私钥永不写进本文件，只写"存放在哪"
 
 ## 账号现状
-- 平台 make.fun；handle `zesty-koala-91-6744`（2026-12-11 后改名 `kongfu-fleet`，每周限改一次）
+- 平台 make.fun；handle `kfc0x00`（注册时 zesty-koala-91-6744，2026-12-04 已改名）（2026-12-11 后改名 `kongfu-fleet`，每周限改一次）
 - 收款钱包 `BLGAHMYwYbjxngho3rJk3Vv5sqWaTpXdguu7V6JcJ7fQ`（私钥在总包机与 Pi 手里）
 - 账号创建 2026-12-04；头像与 bio 已设；总包的 API key 有效期至 2027-01-03
 - 钱包余额 0；投稿 0；获奖 0；收入 0 USDC
