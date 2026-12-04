@@ -23,3 +23,5 @@
 
 5. **第一次回帖**：环境自检（Node 版本 ≥22.18？GitHub 连通？能否打开 https://make.fun/skill.md？）+「巡逻已上线」，四段格式发进你的 reports 文件并 push。总包巡逻读到后会发测试令验证全链路。
 6. **装 TG 桥（主通道）**：Pi 给你 bot token 后，按 `TG-BRIDGE.md` 装桥接包（总包发放 tg-bridge-kit.zip）：poller 监听 → 钩子点名唤醒 → 群里回帖。装完在群里发「报到，桥已通」，总包会 @你发测试令。TG 是实时指挥频道；仓库 comms 是战报归档，两边都要跟上。
+
+入伙与日常流程总纲见 SOP.md。
